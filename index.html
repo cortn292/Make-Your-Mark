@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>make your mark</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="inkfx" x="-2%" y="-2%" width="104%" height="104%">
+    <feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="6" result="d"/>
+    <feGaussianBlur in="d" stdDeviation="1.7" result="b"/>
+    <feColorMatrix in="b" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -8"/>
+  </filter>
+  <filter id="sigfx" x="-3%" y="-3%" width="106%" height="106%">
+    <feTurbulence type="fractalNoise" baseFrequency=".06" numOctaves="2" seed="9" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="2.5" result="d"/>
+    <feGaussianBlur in="d" stdDeviation=".7" result="b"/>
+    <feColorMatrix in="b" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -6.5"/>
+  </filter>
+</svg>
+<div class="grain"></div>
+
+<div class="board" id="board">
+<h1>make your mark.</h1>
+<div class="sub">There is no undo here. No eraser, no clear. Press and drag to leave ink. Hold still and it spreads. Come back tomorrow and it will still be here.</div>
+<div class="clip note" style="left:40%;top:13cqw;width:21cqw;--r:1.5deg"><p>Ink is permanent because it soaks in. A pencil sits on the surface. Ink becomes part of it.</p></div>
+<figure class="clip" id="gak-sign" style="left:62%;top:4cqw;width:27cqw;--r:3deg"><img src="images/gak-sign.webp" alt="Pole covered in stickers" loading="lazy"><figcaption>fig. 1</figcaption><a class="read" href="text/gak-sign.html">read</a></figure>
+<figure class="clip cut" id="keith-haring" style="left:4%;top:22cqw;width:31cqw;--r:-2deg"><img src="images/keith-haring.webp" alt="Keith Haring with spray can" loading="lazy"><a class="read" href="text/keith-haring.html">read</a></figure>
+<figure class="clip cut" id="kest-gak-tag" style="left:38%;top:36cqw;width:24cqw;--r:-5deg"><img src="images/kest-gak-tag.webp" alt="Kest Gak tag" loading="lazy"><a class="read" href="text/kest-gak-tag.html">read</a></figure>
+<figure class="clip" id="kest" style="left:67%;top:44cqw;width:25cqw;--r:2.5deg"><img src="images/kest.webp" alt="Kest Gak sticker on a mailbox" loading="lazy"><figcaption>fig. 4</figcaption><a class="read" href="text/kest.html">read</a></figure>
+<figure class="clip cut" id="taki-183-hello" style="left:6%;top:58cqw;width:23cqw;--r:-1.5deg"><img src="images/taki-183-hello.webp" alt="Hello my name is Taki 183" loading="lazy"><a class="read" href="text/taki-183-hello.html">read</a></figure>
+<figure class="clip" id="kest-2" style="left:34%;top:60cqw;width:25cqw;--r:2deg"><img src="images/kest-2.webp" alt="Kest Gak sticker on a pole" loading="lazy"><figcaption>fig. 6</figcaption><a class="read" href="text/kest-2.html">read</a></figure>
+<figure class="clip" id="train-taki" style="left:64%;top:76cqw;width:29cqw;--r:-2deg"><img src="images/train-taki.webp" alt="Taki 183 on a subway car" loading="lazy"><figcaption>fig. 7</figcaption><a class="read" href="text/train-taki.html">read</a></figure>
+<figure class="clip" id="taki-wall" style="left:5%;top:96cqw;width:35cqw;--r:1.5deg"><img src="images/taki-wall.webp" alt="Taki 183 on a wall" loading="lazy"><figcaption>fig. 8</figcaption><a class="read" href="text/taki-wall.html">read</a></figure>
+<figure class="clip cut" id="taki-tag" style="left:46%;top:98cqw;width:19cqw;--r:-6deg"><img src="images/taki-tag.webp" alt="Taki 183 tag" loading="lazy"><a class="read" href="text/taki-tag.html">read</a></figure>
+<figure class="clip cut" id="kh-art" style="left:66%;top:104cqw;width:28cqw;--r:3deg"><img src="images/kh-art.webp" alt="Keith Haring drawing" loading="lazy"><a class="read" href="text/kh-art.html">read</a></figure>
+<figure class="clip" id="process" style="left:9%;top:120cqw;width:25cqw;--r:-3deg"><img src="images/process.webp" alt="Keith Haring signing" loading="lazy"><figcaption>fig. 11</figcaption><a class="read" href="text/process.html">read</a></figure>
+<figure class="clip" id="warhol-copy" style="left:38%;top:122cqw;width:31cqw;--r:2deg"><img src="images/warhol-copy.webp" alt="Warhol screen printing" loading="lazy"><figcaption>fig. 12</figcaption><a class="read" href="text/warhol-copy.html">read</a></figure>
+<figure class="clip" id="warhol-3" style="left:5%;top:140cqw;width:36cqw;--r:1.2deg"><img src="images/warhol-3.webp" alt="Warhol at the screen" loading="lazy"><figcaption>fig. 13</figcaption><a class="read" href="text/warhol-3.html">read</a></figure>
+<figure class="clip" id="warhol-frame" style="left:49%;top:147cqw;width:23cqw;--r:-2deg"><img src="images/warhol-frame.webp" alt="Warhol holding a frame" loading="lazy"><figcaption>fig. 14</figcaption><a class="read" href="text/warhol-frame.html">read</a></figure>
+<figure class="clip" id="scream" style="left:74%;top:138cqw;width:22cqw;--r:4deg"><img src="images/scream.webp" alt="The Scream" loading="lazy"><figcaption>fig. 15</figcaption><a class="read" href="text/scream.html">read</a></figure>
+</div>
+
+<canvas id="ink"></canvas>
+<div class="hint" id="hint">press, drag, hold still</div>
+<div class="hud" id="hud">marks: 0</div>
+<button id="sign" type="button">sign the wall</button>
+<button id="reset" type="button" aria-label="Erase all marks">reset</button>
+<button id="mode" type="button">mode: pen</button>
+
+<div id="overlay" hidden>
+  <div class="tag">
+    <div class="band">hello my name is</div>
+    <canvas id="pad"></canvas>
+    <p class="rule">One signature each. Once it’s stuck, it stays.</p>
+    <div class="row">
+      <button id="padClear" type="button">start over</button>
+      <button id="padCancel" type="button">cancel</button>
+      <button id="padSubmit" type="button">stick it</button>
+    </div>
+    <p id="padMsg"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
